@@ -24,7 +24,7 @@ export async function renderItem(target: HTMLElement, item: ZoteroItem): Promise
   }
   tmpl.content.appendChild(meta);
 
-  target.innerHTML = tmpl.innerHTML;
+  target.replaceChildren(tmpl.content);
 }
 
 function buildZoteroLink(href: string): HTMLAnchorElement {
